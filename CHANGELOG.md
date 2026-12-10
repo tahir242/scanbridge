@@ -6,6 +6,16 @@ The PHP package, the agent (`@scanbridge/agent`) and the browser SDK (`@scanbrid
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-10
+
+### Added
+- READMEs for the npm packages `@scanbridge/client` and `@scanbridge/agent`, so their npm pages show install and usage instructions.
+- npm metadata: homepage, issue tracker and more search keywords.
+- README: npm version badge.
+
+### Changed
+- README: `npm install @scanbridge/client` now works; the packages are published on npm.
+
 ## [1.2.0] - 2026-12-10
 
 ### Added

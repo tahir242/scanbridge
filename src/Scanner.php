@@ -28,7 +28,7 @@ use Throwable;
  */
 final class Scanner
 {
-    public const VERSION = '1.2.0';
+    public const VERSION = '1.2.1';
 
     /** @var list<callable(ProgressEvent): void> */
     private array $listeners = [];

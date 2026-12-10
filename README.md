@@ -6,6 +6,7 @@ Add a scanner to your Upload button in React, Next.js, Vue, Express, Laravel, pl
 
 [![CI](https://github.com/tahir242/scanbridge/actions/workflows/ci.yml/badge.svg)](https://github.com/tahir242/scanbridge/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/tahir242/scanbridge)](https://github.com/tahir242/scanbridge/releases/latest)
+[![npm](https://img.shields.io/npm/v/@scanbridge/client?label=npm%20%40scanbridge%2Fclient)](https://www.npmjs.com/package/@scanbridge/client)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ![Scanning a page, editing it and saving it to an Express app](docs/images/demo.gif)
@@ -129,7 +130,7 @@ scanbridge-agent origins add https://app.example.com
 ## JavaScript
 
 The scanner is a standard web component, so it works in any framework. Load it once in the browser
-(`npm install @scanbridge/client` once it is on npm, the CDN URL above, or copy [js/src](js/src) into your assets), then:
+(`npm install @scanbridge/client` and `import '@scanbridge/client/ui'`, the CDN URL above, or copy [js/src](js/src) into your assets), then:
 
 **React / Next.js**, with the typed wrapper from [examples/react](examples/react/src/ScanBridgeScanner.tsx):
 

@@ -1,8 +1,13 @@
 {
   "name": "@scanbridge/agent",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Local scanning agent for ScanBridge: a secure localhost REST API in front of NAPS2.Console.",
   "license": "MIT",
+  "author": "tahir242",
+  "homepage": "https://github.com/tahir242/scanbridge#readme",
+  "bugs": {
+    "url": "https://github.com/tahir242/scanbridge/issues"
+  },
   "bin": {
     "scanbridge-agent": "bin/scanbridge-agent.js"
   },
@@ -21,7 +26,20 @@
     "prepack": "node scripts/copy-spec.js",
     "build:sea": "node scripts/build-sea.js"
   },
-  "keywords": ["scanner", "naps2", "twain", "wia", "sane", "escl"],
+  "keywords": [
+    "scanner",
+    "scanning",
+    "document-scanning",
+    "naps2",
+    "twain",
+    "wia",
+    "sane",
+    "escl",
+    "pdf",
+    "ocr",
+    "localhost",
+    "agent"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tahir242/scanbridge.git",
