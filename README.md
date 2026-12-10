@@ -1,5 +1,7 @@
 # ScanBridge
 
+![ScanBridge: scan paper straight into your web app. A drop-in web component and a local agent; works with React, Next.js, Vue, vanilla JS, Express, Flask, PHP and Laravel.](docs/images/social-preview.png)
+
 **Scan paper documents from the browser into any web app. Free and open source, powered by [NAPS2](https://www.naps2.com).**
 
 Add a scanner to your Upload button in React, Next.js, Vue, Express, Laravel, plain PHP or any other stack. Users scan with their own scanner on Windows, macOS or Linux, fix the pages (crop, straighten, rotate, reorder), and the finished PDF lands in your app like any uploaded file. No browser plugin, no per-seat licence, no cloud service: the documents go straight from the user's computer to your server.
