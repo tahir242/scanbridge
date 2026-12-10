@@ -1,6 +1,6 @@
 {
   "name": "@scanbridge/agent",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Local scanning agent for ScanBridge: a secure localhost REST API in front of NAPS2.Console.",
   "license": "MIT",
   "author": "tahir242",

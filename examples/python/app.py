@@ -48,7 +48,7 @@ def scanner():
 <title>ScanBridge Flask example</title>
 <h1>ScanBridge Flask example</h1>
 <scanbridge-scanner upload-url="/api/upload" style="height:640px"></scanbridge-scanner>
-<script type="module" src="https://cdn.jsdelivr.net/gh/tahir242/scanbridge@v1.2.0/js/src/scanbridge-ui.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/tahir242/scanbridge@v1.3.0/js/src/scanbridge-ui.js"></script>
 </html>"""
 
 

@@ -6,8 +6,15 @@ The PHP package, the agent (`@scanbridge/agent`) and the browser SDK (`@scanbrid
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-10
+
 ### Added
-- Local Python/Flask example for receiving and storing ScanBridge uploads.
+- **Python / Flask** example (`examples/python`): receives single and indexed uploads, checks the file signature (PDF, JPEG, PNG, TIFF), limits sizes and stores files under random names. Tested with a real scanner. Thanks to @3bHussein (#12).
+- **Troubleshooting guide** (`docs/troubleshooting.md`) for common agent errors: agent not detected, SmartScreen, `ORIGIN_NOT_ALLOWED`, `UNAUTHORIZED`, `PAYLOAD_TOO_LARGE`, no scanners listed, `OCR_LANGUAGE_MISSING`. Thanks to @3bHussein (#11).
+- README and npm package pages: a header banner.
+
+### Changed
+- CDN snippets in the README and examples point to `@v1.3.0`.
 
 ## [1.2.1] - 2026-12-10
 

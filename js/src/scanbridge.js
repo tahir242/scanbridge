@@ -16,7 +16,7 @@ import { editImage, normalizeEdits } from './scanbridge-edit.js';
 export { editImage, normalizeEdits, defaultEdits, isIdentity, outputSize } from './scanbridge-edit.js';
 
 export const DEFAULT_AGENT_URL = 'http://127.0.0.1:17821';
-export const VERSION = '1.2.1';
+export const VERSION = '1.3.0';
 
 export class ScanBridgeError extends Error {
   constructor(message, { code = 'SCANBRIDGE_ERROR', status = 0, errors = null } = {}) {

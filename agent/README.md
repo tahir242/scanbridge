@@ -1,5 +1,7 @@
 # @scanbridge/agent
 
+![ScanBridge: scan paper straight into your web app. A drop-in web component and a local agent; works with React, Next.js, Vue, vanilla JS, Express, Flask, PHP and Laravel.](https://raw.githubusercontent.com/tahir242/scanbridge/main/docs/images/social-preview.png)
+
 The local scanning agent for [ScanBridge](https://github.com/tahir242/scanbridge): a small HTTP service that runs on the computer the scanner is connected to and lets paired websites scan through [NAPS2](https://www.naps2.com). It listens on `127.0.0.1:17821` only and has no runtime dependencies.
 
 Web apps use it through the [`@scanbridge/client`](https://www.npmjs.com/package/@scanbridge/client) web component. Server code can use it with a token (the [PHP SDK](https://github.com/tahir242/scanbridge#core-php), for example).

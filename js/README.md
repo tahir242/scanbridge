@@ -1,5 +1,7 @@
 # @scanbridge/client
 
+![ScanBridge: scan paper straight into your web app. A drop-in web component and a local agent; works with React, Next.js, Vue, vanilla JS, Express, Flask, PHP and Laravel.](https://raw.githubusercontent.com/tahir242/scanbridge/main/docs/images/social-preview.png)
+
 **Scan paper documents from the browser into any web app.** A drop-in `<scanbridge-scanner>` web component and a small JavaScript SDK for [ScanBridge](https://github.com/tahir242/scanbridge), powered by [NAPS2](https://www.naps2.com). Free and open source (MIT).
 
 Users scan with their own scanner, fix the pages (crop, straighten, rotate, reorder) and the finished PDF is uploaded to your server like any other file. It is a standard web component, tested with React, Next.js, Vue and plain HTML, and it works with any backend that accepts a file upload. No browser plugin, no per-seat licence, no cloud service.
@@ -27,7 +29,7 @@ import '@scanbridge/client/ui'; // registers <scanbridge-scanner>, in the browse
 Or without npm, one tag in any HTML page:
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/gh/tahir242/scanbridge@v1.2.0/js/src/scanbridge-ui.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/tahir242/scanbridge@v1.3.0/js/src/scanbridge-ui.js"></script>
 ```
 
 ## Use
