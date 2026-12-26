@@ -1,0 +1,11 @@
+<main>
+  <h1>ScanBridge + Angular</h1>
+  <scanbridge-scanner #scanner upload-url="/api/upload"></scanbridge-scanner>
+
+  <h2>Server response</h2>
+  @if (response()) {
+    <pre>{{ response() | json }}</pre>
+  } @else {
+    <p>Nothing uploaded yet.</p>
+  }
+</main>

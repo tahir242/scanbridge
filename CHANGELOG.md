@@ -9,6 +9,7 @@ The PHP package, the agent (`@scanbridge/agent`) and the browser SDK (`@scanbrid
 ## [1.3.0] - 2026-12-10
 
 ### Added
+- **Angular** example (`examples/angular`): tested with Angular 22.3 and Node 26.8.1. PDF import, no physical scanner. Works successfully.
 - **Python / Flask** example (`examples/python`): receives single and indexed uploads, checks the file signature (PDF, JPEG, PNG, TIFF), limits sizes and stores files under random names. Tested with a real scanner. Thanks to @3bHussein (#12).
 - **Troubleshooting guide** (`docs/troubleshooting.md`) for common agent errors: agent not detected, SmartScreen, `ORIGIN_NOT_ALLOWED`, `UNAUTHORIZED`, `PAYLOAD_TOO_LARGE`, no scanners listed, `OCR_LANGUAGE_MISSING`. Thanks to @3bHussein (#11).
 - README and npm package pages: a header banner.
